@@ -19,6 +19,10 @@ A modern and responsive Login and Registration interface featuring a premium Bla
 
 ## 🚀 Getting Started
 
+## 🎨 UI Design Preview
+
+![Liquid Glass Login and Register](preview.webp)
+
 Download the source code and open `index.html` in your browser.
 
 ## 📌 Note
