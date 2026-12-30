@@ -5,7 +5,7 @@ featuring a premium Black & Gold Liquid Glass design.
 
 ## 🎨 Design Preview
 
-![Liquid Glass UI](preview.webp)
+![Liquid Glass UI](preview.png)
 
 ## ✨ Features
 
