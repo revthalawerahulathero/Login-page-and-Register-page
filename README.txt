@@ -1,6 +1,26 @@
-LIQUID GLASS - LOGIN & REGISTER
+# Liquid Glass – Login & Register
 
-Extract and open index.html. Login appears first. Click Create Account to switch to Register, or Sign In to return.
-HTML, CSS and JavaScript are all included in index.html.
-For static hosting, upload index.html at the site root.
-This is a frontend demo. No real accounts are created or passwords transmitted.
+A modern and responsive Login and Registration interface featuring a premium Black & Gold Liquid Glass design.
+
+## ✨ Features
+
+- Liquid Glass UI Design
+- Login & Registration Pages
+- Smooth Page Transitions
+- Password Visibility Toggle
+- Form Validation
+- Responsive Mobile & Desktop Layout
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 🚀 Getting Started
+
+Download the source code and open `index.html` in your browser.
+
+## 📌 Note
+
+This project is a frontend UI template. Backend authentication is not included.
