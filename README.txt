@@ -1,15 +1,23 @@
-# Liquid Glass – Login & Register
+# 🔐 Liquid Glass Login & Register
 
-A modern and responsive Login and Registration interface featuring a premium Black & Gold Liquid Glass design.
+A modern and responsive Login and Registration UI
+featuring a premium Black & Gold Liquid Glass design.
+
+## 🎨 Design Preview
+
+![Liquid Glass UI](preview.webp)
 
 ## ✨ Features
 
-- Liquid Glass UI Design
-- Login & Registration Pages
+- Premium Liquid Glass Effect
+- Black & Gold Theme
+- Login Page
+- Registration Page
 - Smooth Page Transitions
-- Password Visibility Toggle
+- Password Show & Hide
 - Form Validation
-- Responsive Mobile & Desktop Layout
+- Fully Responsive Design
+- Mobile & Desktop Support
 
 ## 🛠️ Technologies Used
 
@@ -19,12 +27,11 @@ A modern and responsive Login and Registration interface featuring a premium Bla
 
 ## 🚀 Getting Started
 
-## 🎨 UI Design Preview
-
-![Liquid Glass Login and Register](preview.webp)
-
-Download the source code and open `index.html` in your browser.
+1. Download or clone the repository.
+2. Open the index.html file in your browser.
+3. Explore the Login and Registration interface.
 
 ## 📌 Note
 
-This project is a frontend UI template. Backend authentication is not included.
+This project is a frontend UI template.
+Backend authentication is not included.
